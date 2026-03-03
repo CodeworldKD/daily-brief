@@ -1,0 +1,16 @@
+============================================================
+🚀 超级交易监控系统
+============================================================
+绑定地址: 0.0.0.0:5000
+============================================================
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/super_monitor.py", line 177, in <module>
+    server = HTTPServer(('0.0.0.0', 5000), Handler)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socketserver.py", line 457, in __init__
+    self.server_bind()
+  File "/usr/lib/python3.12/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib/python3.12/socketserver.py", line 473, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use

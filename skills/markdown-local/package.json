@@ -1,0 +1,12 @@
+{
+  "name": "markdown-local",
+  "version": "1.0.0",
+  "description": "A minimal markdown skill for testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo 'Running markdown skill test' && node test.js"
+  },
+  "keywords": ["markdown", "skill"],
+  "author": "OpenClaw",
+  "license": "MIT"
+}

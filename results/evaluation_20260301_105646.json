@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-03-01T10:56:46.158096",
+  "goals": {
+    "sharpe_ratio": {
+      "actual": 0,
+      "target": 1.5,
+      "achieved": false,
+      "completion": 0,
+      "weight": 0.25,
+      "score": 0.0
+    },
+    "max_drawdown": {
+      "actual": 0.0,
+      "target": -0.15,
+      "achieved": "True",
+      "completion": 1,
+      "weight": 0.25,
+      "score": 0.25
+    },
+    "total_return": {
+      "actual": 0.0,
+      "target": 0.1,
+      "achieved": false,
+      "completion": 0,
+      "weight": 0.25,
+      "score": 0.0
+    },
+    "win_rate": {
+      "actual": 0,
+      "target": 0.55,
+      "achieved": false,
+      "completion": 0,
+      "weight": 0.25,
+      "score": 0.0
+    }
+  },
+  "overall_score": 0.25,
+  "goals_met": 1,
+  "total_goals": 4,
+  "metrics": {
+    "sharpe_ratio": 0,
+    "max_drawdown": 0.0,
+    "total_return": 0.0,
+    "win_rate": 0,
+    "total_return_pct": 0.0,
+    "max_drawdown_pct": 0.0
+  },
+  "trades": {
+    "total_trades": 0,
+    "buy_trades": 0,
+    "sell_trades": 0,
+    "winning_trades": 0,
+    "losing_trades": 0
+  },
+  "backtest_info": {
+    "initial_capital": 100000,
+    "final_equity": 100000,
+    "total_return": 0.0
+  }
+}

@@ -1,0 +1,4 @@
+  File "/root/.openclaw/workspace/production_monitor.py", line 293
+    }
+    ^
+SyntaxError: f-string: single '}' is not allowed

@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>交易迭代监控系统</title>
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            color: white;
+            padding: 30px 0;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .status-bar {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        
+        .status-item {
+            text-align: center;
+            padding: 10px 20px;
+        }
+        
+        .status-item h3 {
+            font-size: 0.9em;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        
+        .status-item .value {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #2a5298;
+        }
+        
+        .status-item .status-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+        
+        .status-running {
+            background: #d4edda;
+            color: #155724;
+        }
+        
+        .status-stopped {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .metric-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .metric-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .metric-card h3 {
+            font-size: 1.1em;
+            color: #666;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .metric-value {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #2a5298;
+            margin: 10px 0;
+        }
+        
+        .metric-target {
+            font-size: 0.9em;
+            color: #999;
+            margin-top: 5px;
+        }
+        
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background: #e9ecef;
+            border-radius: 5px;
+            overflow: hidden;
+            margin-top: 10px;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #28a745, #20c997);
+            transition: width 0.5s ease;
+        }
+        
+        .chart-container {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .chart-container h3 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .control-panel {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin: 0 10px;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .btn-danger {
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+            color: white;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .log-container {
+            background: #1e1e1e;
+            color: #d4d4d4;
+            border-radius: 10px;
+            padding: 15px;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 0.85em;
+            max-height: 300px;
+            overflow-y: auto;
+            margin-top: 20px;
+            text-align: left;
+        }
+        
+        .log-line {
+            padding: 2px 0;
+            border-bottom: 1px solid #333;
+        }
+        
+        .log-time {
+            color: #858585;
+        }
+        
+        .log-info { color: #4fc1ff; }
+        .log-success { color: #89d185; }
+        .log-warning { color: #ffd700; }
+        .log-error { color: #f48771; }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            header h1 {
+                font-size: 1.8em;
+            }
+            
+            .metric-value {
+                font-size: 1.8em;
+            }
+            
+            .btn {
+                display: block;
+                margin: 10px auto;
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 交易迭代监控系统</h1>
+            <p>实时监控回测进度与性能指标</p>
+        </header>
+        
+        <!-- 状态栏 -->
+        <div class="status-bar">
+            <div class="status-item">
+                <h3>⚡ 运行状态</h3>
+                <span id="running-status" class="status-badge status-stopped">已停止</span>
+            </div>
+            <div class="status-item">
+                <h3>🔄 迭代次数</h3>
+                <div id="iteration-count" class="value">0</div>
+            </div>
+            <div class="status-item">
+                <h3>⏱️ 运行时间</h3>
+                <div id="runtime" class="value">00:00:00</div>
+            </div>
+            <div class="status-item">
+                <h3>🎯 目标达成</h3>
+                <div id="goals-achieved" class="value">0/4</div>
+            </div>
+        </div>
+        
+        <!-- 指标卡片 -->
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <h3>📊 夏普比率</h3>
+                <div id="sharpe-ratio" class="metric-value">0.00</div>
+                <div class="metric-target">目标: ≥ 1.5</div>
+                <div class="progress-bar">
+                    <div id="sharpe-progress" class="progress-fill" style="width: 0%"></div>
+                </div>
+            </div>
+            
+            <div class="metric-card">
+                <h3>📉 最大回撤</h3>
+                <div id="max-drawdown" class="metric-value">0.00%</div>
+                <div class="metric-target">目标: ≤ 15%</div>
+                <div class="progress-bar">
+                    <div id="drawdown-progress" class="progress-fill" style="width: 100%"></div>
+                </div>
+            </div>
+            
+            <div class="metric-card">
+                <h3>💰 总收益率</h3>
+                <div id="total-return" class="metric-value">0.00%</div>
+                <div class="metric-target">目标: ≥ 10%</div>
+                <div class="progress-bar">
+                    <div id="return-progress" class="progress-fill" style="width: 0%"></div>
+                </div>
+            </div>
+            
+            <div class="metric-card">
+                <h3>🎯 胜率</h3>
+                <div id="win-rate" class="metric-value">0.00%</div>
+                <div class="metric-target">目标: ≥ 55%</div>
+                <div class="progress-bar">
+                    <div id="winrate-progress" class="progress-fill" style="width: 0%"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 图表区域 -->
+        <div class="chart-container">
+            <h3>📈 权益曲线与指标趋势</h3>
+            <canvas id="equityChart" height="100"></canvas>
+        </div>
+        
+        <!-- 控制面板 -->
+        <div class="control-panel">
+            <h3>🎮 控制面板</h3>
+            <button id="btn-start" class="btn btn-primary" onclick="startMonitoring()">
+                ▶️ 开始监控
+            </button>
+            <button id="btn-stop" class="btn btn-danger" onclick="stopMonitoring()" style="display:none;">
+                ⏹️ 停止监控
+            </button>
+            <button id="btn-refresh" class="btn btn-primary" onclick="refreshData()">
+                🔄 刷新数据
+            </button>
+            
+            <!-- 日志显示区域 -->
+            <div id="log-container" class="log-container">
+                <div class="log-line">
+                    <span class="log-time">[系统]</span>
+                    <span class="log-info">监控系统已初始化，等待启动...</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        // Socket.IO 连接
+        const socket = io();
+        let equityChart = null;
+        
+        // 初始化图表
+        function initChart() {
+            const ctx = document.getElementById('equityChart').getContext('2d');
+            equityChart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: [],
+                    datasets: [{
+                        label: '权益曲线',
+                        data: [],
+                        borderColor: 'rgb(75, 192, 192)',
+                        backgroundColor: 'rgba(75, 192, 192, 0.1)',
+                        tension: 0.1
+                    }, {
+                        label: '夏普比率',
+                        data: [],
+                        borderColor: 'rgb(255, 99, 132)',
+                        backgroundColor: 'rgba(255, 99, 132, 0.1)',
+                        tension: 0.1,
+                        yAxisID: 'y1'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    interaction: {
+                        mode: 'index',
+                        intersect: false
+                    },
+                    scales: {
+                        y: {
+                            type: 'linear',
+                            display: true,
+                            position: 'left'
+                        },
+                        y1: {
+                            type: 'linear',
+                            display: true,
+                            position: 'right',
+                            grid: {
+                                drawOnChartArea: false
+                            }
+                        }
+                    }
+                }
+            });
+        }
+        
+        // 更新指标卡片
+        function updateMetrics(data) {
+            if (!data || !data.goals) return;
+            
+            const goals = data.goals;
+            
+            // 夏普比率
+            if (goals.sharpe_ratio) {
+                document.getElementById('sharpe-ratio').textContent = goals.sharpe_ratio.actual.toFixed(2);
+                const progress = Math.min((goals.sharpe_ratio.actual / goals.sharpe_ratio.target) * 100, 100);
+                document.getElementById('sharpe-progress').style.width = progress + '%';
+            }
+            
+            // 最大回撤
+            if (goals.max_drawdown) {
+                document.getElementById('max-drawdown').textContent = (goals.max_drawdown.actual * 100).toFixed(2) + '%';
+                // 回撤越小越好，所以进度条反向
+                const progress = goals.max_drawdown.actual <= goals.max_drawdown.target ? 100 : 
+                    Math.max(0, (1 - (goals.max_drawdown.actual / goals.max_drawdown.target)) * 100);
+                document.getElementById('drawdown-progress').style.width = progress + '%';
+            }
+            
+            // 总收益率
+            if (goals.total_return) {
+                document.getElementById('total-return').textContent = (goals.total_return.actual * 100).toFixed(2) + '%';
+                const progress = Math.min((goals.total_return.actual / goals.total_return.target) * 100, 100);
+                document.getElementById('return-progress').style.width = progress + '%';
+            }
+            
+            // 胜率
+            if (goals.win_rate) {
+                document.getElementById('win-rate').textContent = (goals.win_rate.actual * 100).toFixed(2) + '%';
+                const progress = Math.min((goals.win_rate.actual / goals.win_rate.target) * 100, 100);
+                document.getElementById('winrate-progress').style.width = progress + '%';
+            }
+            
+            // 更新目标达成数
+            document.getElementById('goals-achieved').textContent = data.goals_met + '/4';
+        }
+        
+        // 更新图表
+        function updateChart(history) {
+            if (!equityChart || !history || history.length === 0) return;
+            
+            const labels = history.map(h => {
+                const date = new Date(h.timestamp);
+                return date.toLocaleTimeString();
+            });
+            
+            const equityData = history.map(h => h.metrics.final_equity || 100000);
+            const sharpeData = history.map(h => h.metrics.sharpe_ratio || 0);
+            
+            equityChart.data.labels = labels;
+            equityChart.data.datasets[0].data = equityData;
+            equityChart.data.datasets[1].data = sharpeData;
+            equityChart.update();
+        }
+        
+        // 添加日志
+        function addLog(message, type = 'info') {
+            const logContainer = document.getElementById('log-container');
+            const time = new Date().toLocaleTimeString();
+            
+            const logLine = document.createElement('div');
+            logLine.className = 'log-line';
+            logLine.innerHTML = `
+                <span class="log-time">[${time}]</span>
+                <span class="log-${type}">${message}</span>
+            `;
+            
+            logContainer.appendChild(logLine);
+            logContainer.scrollTop = logContainer.scrollHeight;
+        }
+        
+        // 开始监控
+        function startMonitoring() {
+            fetch('/api/start', { method: 'POST' })
+                .then(r => r.json())
+                .then(data => {
+                    addLog(data.message, 'success');
+                    document.getElementById('btn-start').style.display = 'none';
+                    document.getElementById('btn-stop').style.display = 'inline-block';
+                    document.getElementById('running-status').textContent = '运行中';
+                    document.getElementById('running-status').className = 'status-badge status-running';
+                });
+        }
+        
+        // 停止监控
+        function stopMonitoring() {
+            fetch('/api/stop', { method: 'POST' })
+                .then(r => r.json())
+                .then(data => {
+                    addLog(data.message, 'warning');
+                    document.getElementById('btn-start').style.display = 'inline-block';
+                    document.getElementById('btn-stop').style.display = 'none';
+                    document.getElementById('running-status').textContent = '已停止';
+                    document.getElementById('running-status').className = 'status-badge status-stopped';
+                });
+        }
+        
+        // 刷新数据
+        function refreshData() {
+            Promise.all([
+                fetch('/api/status').then(r => r.json()),
+                fetch('/api/latest').then(r => r.json()),
+                fetch('/api/history').then(r => r.json())
+            ]).then(([status, latest, history]) => {
+                // 更新状态栏
+                document.getElementById('iteration-count').textContent = status.iteration;
+                
+                if (status.start_time) {
+                    const start = new Date(status.start_time);
+                    const now = new Date();
+                    const diff = Math.floor((now - start) / 1000);
+                    const hours = Math.floor(diff / 3600);
+                    const mins = Math.floor((diff % 3600) / 60);
+                    const secs = diff % 60;
+                    document.getElementById('runtime').textContent = 
+                        `${hours.toString().padStart(2,'0')}:${mins.toString().padStart(2,'0')}:${secs.toString().padStart(2,'0')}`;
+                }
+                
+                // 更新运行状态
+                if (status.running) {
+                    document.getElementById('running-status').textContent = '运行中';
+                    document.getElementById('running-status').className = 'status-badge status-running';
+                    document.getElementById('btn-start').style.display = 'none';
+                    document.getElementById('btn-stop').style.display = 'inline-block';
+                } else {
+                    document.getElementById('running-status').textContent = '已停止';
+                    document.getElementById('running-status').className = 'status-badge status-stopped';
+                    document.getElementById('btn-start').style.display = 'inline-block';
+                    document.getElementById('btn-stop').style.display = 'none';
+                }
+                
+                // 更新指标
+                if (latest && latest.goals) {
+                    updateMetrics(latest);
+                }
+                
+                // 更新图表
+                updateChart(history);
+                
+                addLog('数据已刷新', 'success');
+            }).catch(err => {
+                addLog('刷新失败: ' + err.message, 'error');
+            });
+        }
+        
+        // Socket.IO 事件监听
+        socket.on('connect', function() {
+            addLog('已连接到服务器', 'success');
+        });
+        
+        socket.on('disconnect', function() {
+            addLog('与服务器断开连接', 'warning');
+        });
+        
+        socket.on('new_result', function(data) {
+            addLog(`收到新结果 - 迭代 #${data.iteration}`, 'success');
+            updateMetrics(data.result);
+            
+            // 自动刷新历史数据更新图表
+            fetch('/api/history')
+                .then(r => r.json())
+                .then(history => updateChart(history));
+        });
+        
+        socket.on('status', function(data) {
+            console.log('状态更新:', data);
+        });
+        
+        // 页面加载完成后初始化
+        document.addEventListener('DOMContentLoaded', function() {
+            initChart();
+            refreshData();
+            
+            // 定时自动刷新（每10秒）
+            setInterval(refreshData, 10000);
+        });
+    </script>
+</body>
+</html>

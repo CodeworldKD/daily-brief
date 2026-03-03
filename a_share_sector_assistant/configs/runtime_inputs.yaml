@@ -1,0 +1,86 @@
+# A股双板块盘中监控与信号助理 - 运行时配置
+# 生成时间: 2026-03-01
+# 模式: AUTOPILOT_NO_ASK / SAFE_MODE (默认)
+
+meta:
+  timezone: Asia/Shanghai
+  mode: SAFE_MODE
+  created_at: "2026-03-01"
+  version: "1.0.0"
+  todo_inputs:
+    - sector_concept_names: ["商业航天", "AI应用"]
+    - feishu_targets: "CURRENT_BOT_CHAT"
+    - risk_limits: "default_conservative"
+    - initial_watchlist: "auto_build_from_sectors"
+
+secrets:
+  TUSHARE_TOKEN_ENV: "TUSHARE_TOKEN"
+  FEISHU_APP_ID_ENV: "FEISHU_APP_ID"
+  FEISHU_APP_SECRET_ENV: "FEISHU_APP_SECRET"
+
+providers:
+  market_data:
+    primary: tushare_rt_min
+    fallback_chain: [akshare_em_min]
+  post_features:
+    lhb: tushare_top_list
+    moneyflow: tushare_moneyflow
+  news:
+    allow_domains:
+      - sse.com.cn
+      - szse.cn
+      - cninfo.com.cn
+      - tushare.pro
+    max_fetch_per_hour: 60
+
+universe:
+  sectors:
+    commercial_space:
+      concept_name: "商业航天"
+      concept_code: "THS_CONCEPT_CODE_TODO"
+    ai_applications:
+      concept_name: "AI应用"
+      concept_code: "THS_CONCEPT_CODE_TODO"
+
+watchlist:
+  max_symbols: 60
+  bucket_size: 20
+  symbols_by_sector:
+    commercial_space: []
+    ai_applications: []
+
+poll:
+  interval_sec: 30
+  burst_interval_sec: 15
+  burst_duration_sec: 180
+
+signal:
+  cooldown_min: 15
+  max_per_day: 30
+
+risk:
+  single_position_cap_pct: 0.20
+  risk_per_trade_pct: 0.005
+  max_daily_loss_pct: 0.02
+  allow_overnight: false
+  hard_stop_on_data_stale_min: 3
+
+evaluation:
+  window_days: 7
+  min_trades_7d: 10
+  dd_cap_7d_pct: 0.05
+  stop_learning:
+    require_three_single_stock_strategies: true
+    win_rate_7d_min: 0.60
+    require_sim_fills: true
+
+outputs:
+  feishu:
+    mode: "chat+doc+bitable"
+    chat_target: "CURRENT_BOT_CHAT"
+    doc_folder: "drive:/A股盯盘助手/报告归档/"
+  artifacts:
+    signals_csv: "signals/signals.csv"
+    orders_csv: "orders/orders.csv"
+    reports_dir: "reports/"
+    experiments_dir: "experiments/"

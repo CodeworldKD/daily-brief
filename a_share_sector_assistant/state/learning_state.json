@@ -1,0 +1,15 @@
+{
+  "state": "SAFE_MODE",
+  "mode_entered_at": "2026-03-01T00:00:00+08:00",
+  "reason": "Day 1 初始化 - 等待板块成分和watchlist构建完成",
+  "strategies": {
+    "S1": { "status": "PENDING", "win_rate_7d": null, "trades_7d": 0 },
+    "S2": { "status": "PENDING", "win_rate_7d": null, "trades_7d": 0 },
+    "S3": { "status": "PENDING", "win_rate_7d": null, "trades_7d": 0 }
+  },
+  "stop_learning_threshold": {
+    "min_trades_7d": 10,
+    "win_rate_min": 0.60,
+    "all_three_strategies": true
+  }
+}

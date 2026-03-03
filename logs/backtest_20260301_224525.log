@@ -1,0 +1,2169 @@
+[2026-03-01 22:45:25] [INFO] ============================================================
+[2026-03-01 22:45:25] [INFO] 🚀 持续回测运行器启动
+[2026-03-01 22:45:25] [INFO] ============================================================
+[2026-03-01 22:45:25] [INFO] 配置: {'iteration_interval': 60, 'max_iterations': 1000, 'health_check_interval': 30, 'backtest_window': '7d', 'targets': {'sharpe_ratio': 1.5, 'max_drawdown': -0.15, 'total_return': 0.1, 'win_rate': 0.55}}
+[2026-03-01 22:45:25] [WARNING] 发现过期的锁，将覆盖
+[2026-03-01 22:45:25] [INFO] 当前状态: 迭代 709, 目标达成 0/4
+[2026-03-01 22:45:25] [INFO] 继续运行: 继续第 710 次迭代
+[2026-03-01 22:45:25] [INFO] 开始第 710 次回测迭代
+[2026-03-01 22:45:25] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:45:26] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:45:26] [WARNING] 回测失败，等待后继续
+[2026-03-01 22:46:26] [INFO] 继续运行: 继续第 711 次迭代
+[2026-03-01 22:46:26] [INFO] 开始第 711 次回测迭代
+[2026-03-01 22:46:26] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:46:28] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:46:28] [WARNING] 回测失败，等待后继续
+[2026-03-01 22:47:28] [INFO] 继续运行: 继续第 712 次迭代
+[2026-03-01 22:47:28] [INFO] 开始第 712 次回测迭代
+[2026-03-01 22:47:28] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:47:29] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:47:29] [WARNING] 回测失败，等待后继续
+[2026-03-01 22:48:29] [INFO] 继续运行: 继续第 713 次迭代
+[2026-03-01 22:48:29] [INFO] 开始第 713 次回测迭代
+[2026-03-01 22:48:29] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:48:31] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:48:31] [WARNING] 回测失败，等待后继续
+[2026-03-01 22:49:31] [INFO] 继续运行: 继续第 714 次迭代
+[2026-03-01 22:49:31] [INFO] 开始第 714 次回测迭代
+[2026-03-01 22:49:31] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:49:32] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:49:32] [WARNING] 回测失败，等待后继续
+[2026-03-01 22:50:32] [INFO] 继续运行: 继续第 715 次迭代
+[2026-03-01 22:50:32] [INFO] 开始第 715 次回测迭代
+[2026-03-01 22:50:32] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:50:33] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:50:33] [WARNING] 回测失败，等待后继续
+[2026-03-01 22:51:33] [INFO] 继续运行: 继续第 716 次迭代
+[2026-03-01 22:51:33] [INFO] 开始第 716 次回测迭代
+[2026-03-01 22:51:33] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:51:34] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:51:34] [WARNING] 回测失败，等待后继续
+[2026-03-01 22:52:34] [INFO] 继续运行: 继续第 717 次迭代
+[2026-03-01 22:52:34] [INFO] 开始第 717 次回测迭代
+[2026-03-01 22:52:34] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:52:35] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:52:35] [WARNING] 回测失败，等待后继续
+[2026-03-01 22:53:35] [INFO] 继续运行: 继续第 718 次迭代
+[2026-03-01 22:53:35] [INFO] 开始第 718 次回测迭代
+[2026-03-01 22:53:35] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:53:36] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:53:36] [WARNING] 回测失败，等待后继续
+[2026-03-01 22:54:36] [INFO] 继续运行: 继续第 719 次迭代
+[2026-03-01 22:54:36] [INFO] 开始第 719 次回测迭代
+[2026-03-01 22:54:36] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:54:37] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:54:37] [WARNING] 回测失败，等待后继续
+[2026-03-01 22:55:37] [INFO] 继续运行: 继续第 720 次迭代
+[2026-03-01 22:55:37] [INFO] 开始第 720 次回测迭代
+[2026-03-01 22:55:37] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:55:38] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:55:38] [WARNING] 回测失败，等待后继续
+[2026-03-01 22:56:38] [INFO] 继续运行: 继续第 721 次迭代
+[2026-03-01 22:56:38] [INFO] 开始第 721 次回测迭代
+[2026-03-01 22:56:38] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:56:40] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:56:40] [WARNING] 回测失败，等待后继续
+[2026-03-01 22:57:40] [INFO] 继续运行: 继续第 722 次迭代
+[2026-03-01 22:57:40] [INFO] 开始第 722 次回测迭代
+[2026-03-01 22:57:40] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:57:41] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:57:41] [WARNING] 回测失败，等待后继续
+[2026-03-01 22:58:41] [INFO] 继续运行: 继续第 723 次迭代
+[2026-03-01 22:58:41] [INFO] 开始第 723 次回测迭代
+[2026-03-01 22:58:41] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:58:42] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:58:42] [WARNING] 回测失败，等待后继续
+[2026-03-01 22:59:42] [INFO] 继续运行: 继续第 724 次迭代
+[2026-03-01 22:59:42] [INFO] 开始第 724 次回测迭代
+[2026-03-01 22:59:42] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 22:59:43] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 22:59:43] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:00:43] [INFO] 继续运行: 继续第 725 次迭代
+[2026-03-01 23:00:43] [INFO] 开始第 725 次回测迭代
+[2026-03-01 23:00:43] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:00:44] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:00:44] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:01:44] [INFO] 继续运行: 继续第 726 次迭代
+[2026-03-01 23:01:44] [INFO] 开始第 726 次回测迭代
+[2026-03-01 23:01:44] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:01:46] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:01:46] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:02:46] [INFO] 继续运行: 继续第 727 次迭代
+[2026-03-01 23:02:46] [INFO] 开始第 727 次回测迭代
+[2026-03-01 23:02:46] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:02:47] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:02:47] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:03:47] [INFO] 继续运行: 继续第 728 次迭代
+[2026-03-01 23:03:47] [INFO] 开始第 728 次回测迭代
+[2026-03-01 23:03:47] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:03:48] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:03:48] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:04:48] [INFO] 继续运行: 继续第 729 次迭代
+[2026-03-01 23:04:48] [INFO] 开始第 729 次回测迭代
+[2026-03-01 23:04:48] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:04:49] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:04:49] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:05:49] [INFO] 继续运行: 继续第 730 次迭代
+[2026-03-01 23:05:49] [INFO] 开始第 730 次回测迭代
+[2026-03-01 23:05:49] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:05:50] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:05:50] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:06:50] [INFO] 继续运行: 继续第 731 次迭代
+[2026-03-01 23:06:50] [INFO] 开始第 731 次回测迭代
+[2026-03-01 23:06:50] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:06:51] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:06:51] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:07:51] [INFO] 继续运行: 继续第 732 次迭代
+[2026-03-01 23:07:51] [INFO] 开始第 732 次回测迭代
+[2026-03-01 23:07:51] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:07:52] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:07:52] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:08:52] [INFO] 继续运行: 继续第 733 次迭代
+[2026-03-01 23:08:52] [INFO] 开始第 733 次回测迭代
+[2026-03-01 23:08:52] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:08:53] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:08:53] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:09:53] [INFO] 继续运行: 继续第 734 次迭代
+[2026-03-01 23:09:53] [INFO] 开始第 734 次回测迭代
+[2026-03-01 23:09:53] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:09:54] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:09:54] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:10:54] [INFO] 继续运行: 继续第 735 次迭代
+[2026-03-01 23:10:54] [INFO] 开始第 735 次回测迭代
+[2026-03-01 23:10:54] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:10:56] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:10:56] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:11:56] [INFO] 继续运行: 继续第 736 次迭代
+[2026-03-01 23:11:56] [INFO] 开始第 736 次回测迭代
+[2026-03-01 23:11:56] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:11:57] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:11:57] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:12:57] [INFO] 继续运行: 继续第 737 次迭代
+[2026-03-01 23:12:57] [INFO] 开始第 737 次回测迭代
+[2026-03-01 23:12:57] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:12:58] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:12:58] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:13:58] [INFO] 继续运行: 继续第 738 次迭代
+[2026-03-01 23:13:58] [INFO] 开始第 738 次回测迭代
+[2026-03-01 23:13:58] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:13:59] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:13:59] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:14:59] [INFO] 继续运行: 继续第 739 次迭代
+[2026-03-01 23:14:59] [INFO] 开始第 739 次回测迭代
+[2026-03-01 23:14:59] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:15:00] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:15:00] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:16:00] [INFO] 继续运行: 继续第 740 次迭代
+[2026-03-01 23:16:00] [INFO] 开始第 740 次回测迭代
+[2026-03-01 23:16:00] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:16:01] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:16:01] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:17:01] [INFO] 继续运行: 继续第 741 次迭代
+[2026-03-01 23:17:01] [INFO] 开始第 741 次回测迭代
+[2026-03-01 23:17:01] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:17:03] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:17:03] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:18:03] [INFO] 继续运行: 继续第 742 次迭代
+[2026-03-01 23:18:03] [INFO] 开始第 742 次回测迭代
+[2026-03-01 23:18:03] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:18:04] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:18:04] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:19:04] [INFO] 继续运行: 继续第 743 次迭代
+[2026-03-01 23:19:04] [INFO] 开始第 743 次回测迭代
+[2026-03-01 23:19:04] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:19:05] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:19:05] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:20:05] [INFO] 继续运行: 继续第 744 次迭代
+[2026-03-01 23:20:05] [INFO] 开始第 744 次回测迭代
+[2026-03-01 23:20:05] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:20:07] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:20:07] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:21:07] [INFO] 继续运行: 继续第 745 次迭代
+[2026-03-01 23:21:07] [INFO] 开始第 745 次回测迭代
+[2026-03-01 23:21:07] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:21:08] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:21:08] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:22:08] [INFO] 继续运行: 继续第 746 次迭代
+[2026-03-01 23:22:08] [INFO] 开始第 746 次回测迭代
+[2026-03-01 23:22:08] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:22:09] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:22:09] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:23:09] [INFO] 继续运行: 继续第 747 次迭代
+[2026-03-01 23:23:09] [INFO] 开始第 747 次回测迭代
+[2026-03-01 23:23:09] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:23:10] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:23:10] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:24:10] [INFO] 继续运行: 继续第 748 次迭代
+[2026-03-01 23:24:10] [INFO] 开始第 748 次回测迭代
+[2026-03-01 23:24:10] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:24:11] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:24:11] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:25:11] [INFO] 继续运行: 继续第 749 次迭代
+[2026-03-01 23:25:11] [INFO] 开始第 749 次回测迭代
+[2026-03-01 23:25:11] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:25:13] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:25:13] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:26:13] [INFO] 继续运行: 继续第 750 次迭代
+[2026-03-01 23:26:13] [INFO] 开始第 750 次回测迭代
+[2026-03-01 23:26:13] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:26:14] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:26:14] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:27:14] [INFO] 继续运行: 继续第 751 次迭代
+[2026-03-01 23:27:14] [INFO] 开始第 751 次回测迭代
+[2026-03-01 23:27:14] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:27:15] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:27:15] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:28:15] [INFO] 继续运行: 继续第 752 次迭代
+[2026-03-01 23:28:15] [INFO] 开始第 752 次回测迭代
+[2026-03-01 23:28:15] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:28:16] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:28:16] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:29:16] [INFO] 继续运行: 继续第 753 次迭代
+[2026-03-01 23:29:16] [INFO] 开始第 753 次回测迭代
+[2026-03-01 23:29:16] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:29:17] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:29:17] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:30:17] [INFO] 继续运行: 继续第 754 次迭代
+[2026-03-01 23:30:17] [INFO] 开始第 754 次回测迭代
+[2026-03-01 23:30:17] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:30:18] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:30:18] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:31:18] [INFO] 继续运行: 继续第 755 次迭代
+[2026-03-01 23:31:18] [INFO] 开始第 755 次回测迭代
+[2026-03-01 23:31:18] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:31:19] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:31:19] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:32:19] [INFO] 继续运行: 继续第 756 次迭代
+[2026-03-01 23:32:19] [INFO] 开始第 756 次回测迭代
+[2026-03-01 23:32:19] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:32:20] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:32:20] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:33:20] [INFO] 继续运行: 继续第 757 次迭代
+[2026-03-01 23:33:20] [INFO] 开始第 757 次回测迭代
+[2026-03-01 23:33:20] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:33:21] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:33:21] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:34:21] [INFO] 继续运行: 继续第 758 次迭代
+[2026-03-01 23:34:21] [INFO] 开始第 758 次回测迭代
+[2026-03-01 23:34:21] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:34:22] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:34:22] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:35:22] [INFO] 继续运行: 继续第 759 次迭代
+[2026-03-01 23:35:22] [INFO] 开始第 759 次回测迭代
+[2026-03-01 23:35:22] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:35:23] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:35:23] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:36:23] [INFO] 继续运行: 继续第 760 次迭代
+[2026-03-01 23:36:23] [INFO] 开始第 760 次回测迭代
+[2026-03-01 23:36:23] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:36:24] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:36:24] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:37:24] [INFO] 继续运行: 继续第 761 次迭代
+[2026-03-01 23:37:24] [INFO] 开始第 761 次回测迭代
+[2026-03-01 23:37:24] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:37:25] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:37:25] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:38:25] [INFO] 继续运行: 继续第 762 次迭代
+[2026-03-01 23:38:25] [INFO] 开始第 762 次回测迭代
+[2026-03-01 23:38:25] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:38:26] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:38:26] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:39:26] [INFO] 继续运行: 继续第 763 次迭代
+[2026-03-01 23:39:26] [INFO] 开始第 763 次回测迭代
+[2026-03-01 23:39:26] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:39:28] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:39:28] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:40:28] [INFO] 继续运行: 继续第 764 次迭代
+[2026-03-01 23:40:28] [INFO] 开始第 764 次回测迭代
+[2026-03-01 23:40:28] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:40:29] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:40:29] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:41:29] [INFO] 继续运行: 继续第 765 次迭代
+[2026-03-01 23:41:29] [INFO] 开始第 765 次回测迭代
+[2026-03-01 23:41:29] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:41:30] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:41:30] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:42:30] [INFO] 继续运行: 继续第 766 次迭代
+[2026-03-01 23:42:30] [INFO] 开始第 766 次回测迭代
+[2026-03-01 23:42:30] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:42:31] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:42:31] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:43:31] [INFO] 继续运行: 继续第 767 次迭代
+[2026-03-01 23:43:31] [INFO] 开始第 767 次回测迭代
+[2026-03-01 23:43:31] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:43:32] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:43:32] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:44:32] [INFO] 继续运行: 继续第 768 次迭代
+[2026-03-01 23:44:32] [INFO] 开始第 768 次回测迭代
+[2026-03-01 23:44:32] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:44:33] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:44:33] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:45:33] [INFO] 继续运行: 继续第 769 次迭代
+[2026-03-01 23:45:33] [INFO] 开始第 769 次回测迭代
+[2026-03-01 23:45:33] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:45:34] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:45:34] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:46:34] [INFO] 继续运行: 继续第 770 次迭代
+[2026-03-01 23:46:34] [INFO] 开始第 770 次回测迭代
+[2026-03-01 23:46:34] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:46:35] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:46:35] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:47:35] [INFO] 继续运行: 继续第 771 次迭代
+[2026-03-01 23:47:35] [INFO] 开始第 771 次回测迭代
+[2026-03-01 23:47:35] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:47:36] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:47:36] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:48:36] [INFO] 继续运行: 继续第 772 次迭代
+[2026-03-01 23:48:36] [INFO] 开始第 772 次回测迭代
+[2026-03-01 23:48:36] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:48:37] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:48:37] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:49:37] [INFO] 继续运行: 继续第 773 次迭代
+[2026-03-01 23:49:37] [INFO] 开始第 773 次回测迭代
+[2026-03-01 23:49:37] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:49:38] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:49:38] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:50:38] [INFO] 继续运行: 继续第 774 次迭代
+[2026-03-01 23:50:38] [INFO] 开始第 774 次回测迭代
+[2026-03-01 23:50:38] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:50:40] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:50:40] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:51:40] [INFO] 继续运行: 继续第 775 次迭代
+[2026-03-01 23:51:40] [INFO] 开始第 775 次回测迭代
+[2026-03-01 23:51:40] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:51:41] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:51:41] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:52:41] [INFO] 继续运行: 继续第 776 次迭代
+[2026-03-01 23:52:41] [INFO] 开始第 776 次回测迭代
+[2026-03-01 23:52:41] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:52:42] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:52:42] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:53:42] [INFO] 继续运行: 继续第 777 次迭代
+[2026-03-01 23:53:42] [INFO] 开始第 777 次回测迭代
+[2026-03-01 23:53:42] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:53:43] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:53:43] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:54:43] [INFO] 继续运行: 继续第 778 次迭代
+[2026-03-01 23:54:43] [INFO] 开始第 778 次回测迭代
+[2026-03-01 23:54:43] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:54:44] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:54:44] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:55:44] [INFO] 继续运行: 继续第 779 次迭代
+[2026-03-01 23:55:44] [INFO] 开始第 779 次回测迭代
+[2026-03-01 23:55:44] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:55:46] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:55:46] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:56:46] [INFO] 继续运行: 继续第 780 次迭代
+[2026-03-01 23:56:46] [INFO] 开始第 780 次回测迭代
+[2026-03-01 23:56:46] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:56:47] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:56:47] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:57:47] [INFO] 继续运行: 继续第 781 次迭代
+[2026-03-01 23:57:47] [INFO] 开始第 781 次回测迭代
+[2026-03-01 23:57:47] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:57:48] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:57:48] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:58:48] [INFO] 继续运行: 继续第 782 次迭代
+[2026-03-01 23:58:48] [INFO] 开始第 782 次回测迭代
+[2026-03-01 23:58:48] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:58:49] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:58:49] [WARNING] 回测失败，等待后继续
+[2026-03-01 23:59:49] [INFO] 继续运行: 继续第 783 次迭代
+[2026-03-01 23:59:49] [INFO] 开始第 783 次回测迭代
+[2026-03-01 23:59:49] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-01 23:59:50] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-01 23:59:50] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:00:50] [INFO] 继续运行: 继续第 784 次迭代
+[2026-03-02 00:00:50] [INFO] 开始第 784 次回测迭代
+[2026-03-02 00:00:50] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:00:52] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:00:52] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:01:52] [INFO] 继续运行: 继续第 785 次迭代
+[2026-03-02 00:01:52] [INFO] 开始第 785 次回测迭代
+[2026-03-02 00:01:52] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:01:53] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:01:53] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:02:53] [INFO] 继续运行: 继续第 786 次迭代
+[2026-03-02 00:02:53] [INFO] 开始第 786 次回测迭代
+[2026-03-02 00:02:53] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:02:54] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:02:54] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:03:54] [INFO] 继续运行: 继续第 787 次迭代
+[2026-03-02 00:03:54] [INFO] 开始第 787 次回测迭代
+[2026-03-02 00:03:54] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:03:55] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:03:55] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:04:55] [INFO] 继续运行: 继续第 788 次迭代
+[2026-03-02 00:04:55] [INFO] 开始第 788 次回测迭代
+[2026-03-02 00:04:55] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:04:56] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:04:56] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:05:56] [INFO] 继续运行: 继续第 789 次迭代
+[2026-03-02 00:05:56] [INFO] 开始第 789 次回测迭代
+[2026-03-02 00:05:56] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:05:57] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:05:57] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:06:57] [INFO] 继续运行: 继续第 790 次迭代
+[2026-03-02 00:06:57] [INFO] 开始第 790 次回测迭代
+[2026-03-02 00:06:57] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:06:58] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:06:58] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:07:58] [INFO] 继续运行: 继续第 791 次迭代
+[2026-03-02 00:07:58] [INFO] 开始第 791 次回测迭代
+[2026-03-02 00:07:58] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:07:59] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:07:59] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:08:59] [INFO] 继续运行: 继续第 792 次迭代
+[2026-03-02 00:08:59] [INFO] 开始第 792 次回测迭代
+[2026-03-02 00:08:59] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:09:01] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:09:01] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:10:01] [INFO] 继续运行: 继续第 793 次迭代
+[2026-03-02 00:10:01] [INFO] 开始第 793 次回测迭代
+[2026-03-02 00:10:01] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:10:02] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:10:02] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:11:02] [INFO] 继续运行: 继续第 794 次迭代
+[2026-03-02 00:11:02] [INFO] 开始第 794 次回测迭代
+[2026-03-02 00:11:02] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:11:03] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:11:03] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:12:03] [INFO] 继续运行: 继续第 795 次迭代
+[2026-03-02 00:12:03] [INFO] 开始第 795 次回测迭代
+[2026-03-02 00:12:03] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:12:04] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:12:04] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:13:04] [INFO] 继续运行: 继续第 796 次迭代
+[2026-03-02 00:13:04] [INFO] 开始第 796 次回测迭代
+[2026-03-02 00:13:04] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:13:06] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:13:06] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:14:06] [INFO] 继续运行: 继续第 797 次迭代
+[2026-03-02 00:14:06] [INFO] 开始第 797 次回测迭代
+[2026-03-02 00:14:06] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:14:08] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:14:08] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:15:08] [INFO] 继续运行: 继续第 798 次迭代
+[2026-03-02 00:15:08] [INFO] 开始第 798 次回测迭代
+[2026-03-02 00:15:08] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:15:09] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:15:09] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:16:09] [INFO] 继续运行: 继续第 799 次迭代
+[2026-03-02 00:16:09] [INFO] 开始第 799 次回测迭代
+[2026-03-02 00:16:09] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:16:10] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:16:10] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:17:10] [INFO] 继续运行: 继续第 800 次迭代
+[2026-03-02 00:17:10] [INFO] 开始第 800 次回测迭代
+[2026-03-02 00:17:10] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:17:11] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:17:11] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:18:11] [INFO] 继续运行: 继续第 801 次迭代
+[2026-03-02 00:18:11] [INFO] 开始第 801 次回测迭代
+[2026-03-02 00:18:11] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:18:12] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:18:12] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:19:12] [INFO] 继续运行: 继续第 802 次迭代
+[2026-03-02 00:19:12] [INFO] 开始第 802 次回测迭代
+[2026-03-02 00:19:12] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:19:14] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:19:14] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:20:14] [INFO] 继续运行: 继续第 803 次迭代
+[2026-03-02 00:20:14] [INFO] 开始第 803 次回测迭代
+[2026-03-02 00:20:14] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:20:16] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:20:17] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:21:17] [INFO] 继续运行: 继续第 804 次迭代
+[2026-03-02 00:21:17] [INFO] 开始第 804 次回测迭代
+[2026-03-02 00:21:17] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:21:18] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:21:18] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:22:18] [INFO] 继续运行: 继续第 805 次迭代
+[2026-03-02 00:22:18] [INFO] 开始第 805 次回测迭代
+[2026-03-02 00:22:18] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:22:19] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:22:19] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:23:19] [INFO] 继续运行: 继续第 806 次迭代
+[2026-03-02 00:23:19] [INFO] 开始第 806 次回测迭代
+[2026-03-02 00:23:19] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:23:20] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:23:20] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:24:20] [INFO] 继续运行: 继续第 807 次迭代
+[2026-03-02 00:24:20] [INFO] 开始第 807 次回测迭代
+[2026-03-02 00:24:20] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:24:21] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:24:21] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:25:21] [INFO] 继续运行: 继续第 808 次迭代
+[2026-03-02 00:25:21] [INFO] 开始第 808 次回测迭代
+[2026-03-02 00:25:21] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:25:22] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:25:22] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:26:22] [INFO] 继续运行: 继续第 809 次迭代
+[2026-03-02 00:26:22] [INFO] 开始第 809 次回测迭代
+[2026-03-02 00:26:22] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:26:24] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:26:24] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:27:24] [INFO] 继续运行: 继续第 810 次迭代
+[2026-03-02 00:27:24] [INFO] 开始第 810 次回测迭代
+[2026-03-02 00:27:24] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:27:25] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:27:25] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:28:25] [INFO] 继续运行: 继续第 811 次迭代
+[2026-03-02 00:28:25] [INFO] 开始第 811 次回测迭代
+[2026-03-02 00:28:25] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:28:26] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:28:26] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:29:26] [INFO] 继续运行: 继续第 812 次迭代
+[2026-03-02 00:29:26] [INFO] 开始第 812 次回测迭代
+[2026-03-02 00:29:26] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:29:28] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:29:28] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:30:28] [INFO] 继续运行: 继续第 813 次迭代
+[2026-03-02 00:30:28] [INFO] 开始第 813 次回测迭代
+[2026-03-02 00:30:28] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:30:29] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:30:29] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:31:29] [INFO] 继续运行: 继续第 814 次迭代
+[2026-03-02 00:31:29] [INFO] 开始第 814 次回测迭代
+[2026-03-02 00:31:29] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:31:30] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:31:30] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:32:30] [INFO] 继续运行: 继续第 815 次迭代
+[2026-03-02 00:32:30] [INFO] 开始第 815 次回测迭代
+[2026-03-02 00:32:30] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:32:32] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:32:32] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:33:32] [INFO] 继续运行: 继续第 816 次迭代
+[2026-03-02 00:33:32] [INFO] 开始第 816 次回测迭代
+[2026-03-02 00:33:32] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:33:33] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:33:33] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:34:33] [INFO] 继续运行: 继续第 817 次迭代
+[2026-03-02 00:34:33] [INFO] 开始第 817 次回测迭代
+[2026-03-02 00:34:33] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:34:34] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:34:34] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:35:34] [INFO] 继续运行: 继续第 818 次迭代
+[2026-03-02 00:35:34] [INFO] 开始第 818 次回测迭代
+[2026-03-02 00:35:34] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:35:35] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:35:35] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:36:35] [INFO] 继续运行: 继续第 819 次迭代
+[2026-03-02 00:36:35] [INFO] 开始第 819 次回测迭代
+[2026-03-02 00:36:35] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:36:36] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:36:36] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:37:36] [INFO] 继续运行: 继续第 820 次迭代
+[2026-03-02 00:37:36] [INFO] 开始第 820 次回测迭代
+[2026-03-02 00:37:36] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:37:38] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:37:38] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:38:38] [INFO] 继续运行: 继续第 821 次迭代
+[2026-03-02 00:38:38] [INFO] 开始第 821 次回测迭代
+[2026-03-02 00:38:38] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:38:40] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:38:40] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:39:40] [INFO] 继续运行: 继续第 822 次迭代
+[2026-03-02 00:39:40] [INFO] 开始第 822 次回测迭代
+[2026-03-02 00:39:40] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:39:41] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:39:41] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:40:41] [INFO] 继续运行: 继续第 823 次迭代
+[2026-03-02 00:40:41] [INFO] 开始第 823 次回测迭代
+[2026-03-02 00:40:41] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:40:43] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:40:43] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:41:43] [INFO] 继续运行: 继续第 824 次迭代
+[2026-03-02 00:41:43] [INFO] 开始第 824 次回测迭代
+[2026-03-02 00:41:43] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:41:44] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:41:44] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:42:44] [INFO] 继续运行: 继续第 825 次迭代
+[2026-03-02 00:42:44] [INFO] 开始第 825 次回测迭代
+[2026-03-02 00:42:44] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:42:45] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:42:45] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:43:45] [INFO] 继续运行: 继续第 826 次迭代
+[2026-03-02 00:43:45] [INFO] 开始第 826 次回测迭代
+[2026-03-02 00:43:45] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:43:46] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:43:46] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:44:46] [INFO] 继续运行: 继续第 827 次迭代
+[2026-03-02 00:44:46] [INFO] 开始第 827 次回测迭代
+[2026-03-02 00:44:46] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:44:48] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:44:48] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:45:48] [INFO] 继续运行: 继续第 828 次迭代
+[2026-03-02 00:45:48] [INFO] 开始第 828 次回测迭代
+[2026-03-02 00:45:48] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:45:49] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:45:49] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:46:49] [INFO] 继续运行: 继续第 829 次迭代
+[2026-03-02 00:46:49] [INFO] 开始第 829 次回测迭代
+[2026-03-02 00:46:49] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:46:50] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:46:50] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:47:50] [INFO] 继续运行: 继续第 830 次迭代
+[2026-03-02 00:47:50] [INFO] 开始第 830 次回测迭代
+[2026-03-02 00:47:50] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:47:51] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:47:51] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:48:51] [INFO] 继续运行: 继续第 831 次迭代
+[2026-03-02 00:48:51] [INFO] 开始第 831 次回测迭代
+[2026-03-02 00:48:51] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:48:52] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:48:52] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:49:52] [INFO] 继续运行: 继续第 832 次迭代
+[2026-03-02 00:49:52] [INFO] 开始第 832 次回测迭代
+[2026-03-02 00:49:52] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:49:53] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:49:53] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:50:53] [INFO] 继续运行: 继续第 833 次迭代
+[2026-03-02 00:50:53] [INFO] 开始第 833 次回测迭代
+[2026-03-02 00:50:53] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:50:55] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:50:55] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:51:55] [INFO] 继续运行: 继续第 834 次迭代
+[2026-03-02 00:51:55] [INFO] 开始第 834 次回测迭代
+[2026-03-02 00:51:55] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:51:56] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:51:56] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:52:56] [INFO] 继续运行: 继续第 835 次迭代
+[2026-03-02 00:52:56] [INFO] 开始第 835 次回测迭代
+[2026-03-02 00:52:56] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:52:57] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:52:57] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:53:57] [INFO] 继续运行: 继续第 836 次迭代
+[2026-03-02 00:53:57] [INFO] 开始第 836 次回测迭代
+[2026-03-02 00:53:57] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:54:01] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:54:01] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:55:01] [INFO] 继续运行: 继续第 837 次迭代
+[2026-03-02 00:55:01] [INFO] 开始第 837 次回测迭代
+[2026-03-02 00:55:01] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:55:02] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:55:02] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:56:02] [INFO] 继续运行: 继续第 838 次迭代
+[2026-03-02 00:56:02] [INFO] 开始第 838 次回测迭代
+[2026-03-02 00:56:02] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:56:04] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:56:04] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:57:04] [INFO] 继续运行: 继续第 839 次迭代
+[2026-03-02 00:57:04] [INFO] 开始第 839 次回测迭代
+[2026-03-02 00:57:04] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:57:07] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:57:07] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:58:07] [INFO] 继续运行: 继续第 840 次迭代
+[2026-03-02 00:58:07] [INFO] 开始第 840 次回测迭代
+[2026-03-02 00:58:07] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:58:08] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:58:08] [WARNING] 回测失败，等待后继续
+[2026-03-02 00:59:08] [INFO] 继续运行: 继续第 841 次迭代
+[2026-03-02 00:59:08] [INFO] 开始第 841 次回测迭代
+[2026-03-02 00:59:08] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 00:59:10] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 00:59:10] [WARNING] 回测失败，等待后继续
+[2026-03-02 01:00:10] [INFO] 继续运行: 继续第 842 次迭代
+[2026-03-02 01:00:10] [INFO] 开始第 842 次回测迭代
+[2026-03-02 01:00:10] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 01:00:11] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 01:00:11] [WARNING] 回测失败，等待后继续
+[2026-03-02 01:01:11] [INFO] 继续运行: 继续第 843 次迭代
+[2026-03-02 01:01:11] [INFO] 开始第 843 次回测迭代
+[2026-03-02 01:01:11] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 01:01:12] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 01:01:12] [WARNING] 回测失败，等待后继续
+[2026-03-02 01:02:12] [INFO] 继续运行: 继续第 844 次迭代
+[2026-03-02 01:02:12] [INFO] 开始第 844 次回测迭代
+[2026-03-02 01:02:12] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results
+[2026-03-02 01:02:13] [ERROR] 回测失败: Traceback (most recent call last):
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 213, in main
+    result = run_backtest(args)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/.openclaw/workspace/scripts/backtest_runner.py", line 94, in run_backtest
+    data_loader = MockDataLoader(seed=42)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MockDataLoader.__init__() got an unexpected keyword argument 'seed'
+
+[2026-03-02 01:02:13] [WARNING] 回测失败，等待后继续
+[2026-03-02 01:03:13] [INFO] 继续运行: 继续第 845 次迭代
+[2026-03-02 01:03:13] [INFO] 开始第 845 次回测迭代
+[2026-03-02 01:03:13] [INFO] 执行命令: /usr/bin/python3 /root/.openclaw/workspace/scripts/backtest_runner.py --window 7d --output /root/.openclaw/workspace/results

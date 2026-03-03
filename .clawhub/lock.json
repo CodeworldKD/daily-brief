@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "skills": {
+    "skill-vetter": {
+      "version": "1.0.0",
+      "installedAt": 1772219348701
+    },
+    "tavily-search": {
+      "version": "1.0.0",
+      "installedAt": 1772219407468
+    },
+    "self-improving-agent": {
+      "version": "1.0.11",
+      "installedAt": 1772219474531
+    },
+    "proactive-agent": {
+      "version": "3.1.0",
+      "installedAt": 1772219526062
+    },
+    "github": {
+      "version": "1.0.0",
+      "installedAt": 1772219582447
+    },
+    "summarize": {
+      "version": "1.0.0",
+      "installedAt": 1772219649485
+    },
+    "find-skills": {
+      "version": "0.1.0",
+      "installedAt": 1772219947777
+    },
+    "agent-memory": {
+      "version": "1.0.0",
+      "installedAt": 1772220248269
+    }
+  }
+}
